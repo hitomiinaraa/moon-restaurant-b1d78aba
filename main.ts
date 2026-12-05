@@ -9,3 +9,4 @@ if (review.length > 240) {
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", review, "utf8");
+// A quiet note left here for whoever tends this garden next.
